@@ -35,7 +35,7 @@ export default function Footer() {
         </a>
 
         <p className="text-white/30 text-xs">
-          © {new Date().getFullYear()} Danny Qubain. All rights reserved.
+          ©  Danny Qubain. All rights reserved.
         </p>
       </div>
     </footer>
