@@ -10,6 +10,7 @@ import Experience from "@/components/sections/Experience";
 import Education from "@/components/sections/Education";
 import Affiliations from "@/components/sections/Affiliations";
 import Contact from "@/components/sections/Contact";
+import Companies from "@/components/sections/Companies"
 
 export default function Home() {
   return (
@@ -19,6 +20,7 @@ export default function Home() {
       <Hero />
       <Achievements />
       <About />
+      <Companies />
       <Expertise />
       <Experience />
       <Education />
