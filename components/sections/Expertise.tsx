@@ -48,10 +48,6 @@ export default function Expertise() {
 
               <div className="flex items-center justify-between">
 
-                <span className="text-[#A88958] text-sm tracking-widest">
-                  {item.number}
-                </span>
-
                 <span className="text-[#101C2C]/40 text-[10px] uppercase tracking-[0.2em]">
                   {item.tag}
                 </span>

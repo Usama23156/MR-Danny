@@ -47,9 +47,7 @@ export default function Achievements() {
             >
 
               {/* Number */}
-              <span className="text-[#B99A68] text-xs tracking-[0.2em]">
-                0{index + 1}
-              </span>
+             
 
               <h3 className="font-serif text-5xl md:text-6xl xl:text-7xl text-[#101C2C] mt-8 tracking-tight group-hover:text-[#A88958] transition-colors duration-300">
                 {item.value}

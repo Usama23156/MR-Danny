@@ -2,11 +2,18 @@
 @import "tailwindcss";
 
 :root {
-  --background: #101c2c;
-  --foreground: #f5f3ee;
-  --gold: #c5a46d;
-  --navy: #101c2c;
-  --navy-light: #17283b;
+  --background: #ffffff;
+  --foreground: #17283b;
+
+  --navy: #17283b;
+  --navy-light: #24384d;
+
+  --gold: #b99a68;
+
+  --surface: #f4f5f6;
+  --text-primary: #17283b;
+  --text-secondary: #59616b;
+  --border: #e5e7eb;
 }
 
 * {
@@ -15,7 +22,7 @@
 }
 
 html {
-  scroll-padding-top: 90px;
+  scroll-padding-top: 100px;
 }
 
 body {
@@ -27,11 +34,21 @@ body {
 h1,
 h2,
 h3,
-h4 {
+h4,
+h5,
+h6 {
   font-family: var(--font-playfair), serif;
 }
 
 ::selection {
   background: var(--gold);
   color: var(--navy);
+}
+
+a {
+  transition: color 0.2s ease;
+}
+
+button {
+  cursor: pointer;
 }
